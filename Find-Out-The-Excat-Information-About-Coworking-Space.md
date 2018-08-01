@@ -9,7 +9,8 @@ Do you require a hotdesk, devoted work area or a private office? Contingent upon
 What Facilities Are Included in the enrollment?
  
 Numerous collaborating [LeadCandy](http://www.leadcandy.co.uk/3-simple-questions-to-finding-your-ideal-coworking-space/) spaces offer free Wi-Fi as standard, notwithstanding, in the event that you mean to send and get vast illustrations documents, it may be worth asking how much data transmission the Wi-Fi can deal with before moving in. Most suppliers will incorporate administrations, for example, complimentary espresso and tea, boundless printing and photocopying, access to meeting/gathering rooms, access to private soundproof telephone stalls and occasion spaces, in any case if these aren't imperative to you, you might pay excessively for enhancements that you will never use, rather influence a rundown of the things you to need and check them off as you go on your visit. 
-http://www.leadcandy.co.uk/wp-content/uploads/2018/01/20160413-Old-Street-Hallways-3-1080x720.jpg
+
+![](http://www.leadcandy.co.uk/wp-content/uploads/2018/01/20160413-Old-Street-Hallways-3-1080x720.jpg)
 
 Who are alternate individuals? 
 
